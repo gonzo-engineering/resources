@@ -151,6 +151,7 @@ So help us, we live in a digital age now. A growing number of stories are powere
 - [Google Dataset Search](https://datasetsearch.research.google.com/)
 - [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets)
 - [Berkeley Library’s NGO Data Sources directory](https://guides.lib.berkeley.edu/c.php?g=496970&p=3401927)
+- [SaaS Facts](https://saasfacts.org/data/) - Open CC BY dataset of quote-backed SaaS vendor facts for journalism and research.
 
 ### Portals
 
